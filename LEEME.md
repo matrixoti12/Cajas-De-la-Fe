@@ -4,7 +4,7 @@ Sitio web para la campaña de apadrinamiento de Iglesia Pacto y Bendición, comu
 
 ## Contenido
 
-- `index.html`: portada, lista de 10 perfiles, explicación del proyecto, guía de regalos, preguntas frecuentes, fechas y botón de WhatsApp.
+- `index.html`: portada, lista de 11 perfiles, explicación del proyecto, guía de regalos, preguntas frecuentes, fechas y botón de WhatsApp.
 - `styles.css`: diseño responsive con la línea gráfica del material de referencia (fucsia, turquesa, amarillo, blanco y púrpura).
 - `app.js`: perfiles, búsqueda y mensajes prellenados para WhatsApp.
 - `config.js`: número de coordinación y URL de hoja pública opcional para estados.
