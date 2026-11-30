@@ -1,6 +1,7 @@
 'use strict';
 // La web NO hace reservas. Una conversación de WhatsApp no significa confirmación.
 const CHILDREN = [
+  {id:'lian', name:'Lían Aldair Ayala Cruz', age:2, likes:'Carritos', shirt:'Para niño 2 años', shoes:'Para niño 2 años', image:'assets/lian-aldair-ayala-cruz.png'},
   {id:'angel', name:'Ángel Antonio Figueroa Lovato', age:12, likes:'Carritos Hot Wheels', shirt:'XL', shoes:'41', image:'assets/angel.webp'},
   {id:'emeli', name:'Emeli Michell López', age:8, likes:'Peluches de panda', shirt:'10', shoes:'36', image:'assets/emeli.webp'},
   {id:'breydy', name:'Breydy Samara Figueroa Mejía', age:8, likes:'Peluches', shirt:'8', shoes:'30', image:'assets/breydy.webp'},

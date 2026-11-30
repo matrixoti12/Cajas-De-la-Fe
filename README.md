@@ -15,8 +15,8 @@ Los enlaces de imágenes y recursos son relativos para funcionar bajo la ruta de
 - WhatsApp y hoja CSV opcional: `config.js`.
 - Apariencia y ajustes de celular: `styles.css`.
 
-El sitio incluye 11 fichas; la meta de la campaña es de 20 niños.
-Las 11 fichas incluyen fotografía. Las tallas pendientes se indican en cada ficha.
+El sitio incluye 12 fichas; la meta de la campaña es de 20 niños.
+Las 12 fichas incluyen fotografía. Las tallas pendientes se indican en cada ficha.
 Consultar por WhatsApp no reserva ni confirma un apadrinamiento.
 
 Consulta [LEEME.md](LEEME.md) para la guía completa de configuración y operación.
